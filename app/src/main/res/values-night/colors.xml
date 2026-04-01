@@ -1,0 +1,11 @@
+<resources>
+    <color name="surfaceBackground">#0B0F12</color>
+    <color name="screenCard">#182026</color>
+    <color name="textPrimary">#F5F7FA</color>
+    <color name="textSecondary">#A3B0BF</color>
+    <color name="mintSoft">#12352C</color>
+    <color name="chipRedSoft">#40212A</color>
+    <color name="chipOrangeSoft">#40311B</color>
+    <color name="chipBlueSoft">#1D284A</color>
+    <color name="chipGreenSoft">#193022</color>
+</resources>

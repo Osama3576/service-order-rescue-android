@@ -1,0 +1,15 @@
+<resources>
+    <string-array name="service_types">
+        <item>Electrical</item>
+        <item>HVAC</item>
+        <item>Plumbing</item>
+        <item>Inspection</item>
+        <item>Maintenance</item>
+        <item>Installation</item>
+    </string-array>
+    <string-array name="status_options">
+        <item>Pending</item>
+        <item>In Progress</item>
+        <item>Completed</item>
+    </string-array>
+</resources>
